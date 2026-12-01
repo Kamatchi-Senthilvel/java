@@ -131,3 +131,140 @@
 // 		System.out.println("Student Achievements: " + stu.achievements);
 // 	}
 // }
+
+
+/*import java.util.Scanner;
+
+class Numb {
+	int a;
+	int b;
+	String method;
+}
+
+class Addition extends Numb {
+	int calculate(int a, int b){
+		return a + b ;
+	}
+}
+
+class Subtraction extends Numb {
+	int subCalculate(int a, int b){
+		return a-b ;
+	}
+}
+
+class Multiple extends Numb {
+	int multiCalculate(int a, int b){
+		return a*b;
+	}
+}
+
+class Division extends Numb {
+	int divisionCal(int a , int b){
+		return a/b;
+	}
+}
+
+public class Main{
+	public static void main(String[] args){
+		Scanner sc = new Scanner(System.in);
+		Numb num = new Numb();
+		System.out.print("Enter A:");
+		num.a = sc.nextInt();
+		sc.nextLine();
+		System.out.print("Enter B:");
+		num.b = sc.nextInt();
+		sc.nextLine();
+		System.out.print("Enter Method:");
+		num.method = sc.nextLine();
+		
+		Addition add = new Addition();
+		Subtraction sub = new Subtraction();
+		Multiple mul = new Multiple();
+		Division divi = new Division();
+		
+		switch(num.method){
+			case "Add":
+			System.out.println(add.calculate(num.a,num.b));
+			break;
+			case "Sub":
+			System.out.println(sub.subCalculate(num.a,num.b));
+			break;
+			case "Multi":
+			System.out.println(mul.multiCalculate(num.a,num.b));
+			break;
+			case "div":
+			System.out.println(divi.divisionCal(num.a,num.b));
+			break;
+			default:
+			System.out.println("Invalid choice");
+		}
+	}
+}
+
+*/		
+
+/*import java.util.Scanner;
+
+class Calculator {
+	
+	
+
+	double addition(double a , double b){
+		return a + b ;
+	}
+	
+	double subtraction(double a, double b){
+		return a - b ;
+	}
+	
+	double multiple(double a , double b){
+		return a * b ;
+	}
+	
+	double division (double a, double b){
+		return a/b;
+	}
+	
+}
+
+public class Main {
+	public static void main(String[] args){
+		Scanner sc = new Scanner(System.in);
+		Calculator calci = new Calculator();
+		System.out.print("Enter first number: ");
+		 double a = sc.nextDouble();
+		System.out.print("Enter second number: ");
+		 double b = sc.nextDouble();
+		 
+		System.out.println("Choose operation:");
+		System.out.println("1. Addition");
+		System.out.println("2. Subtraction");
+		System.out.println("3. Multiplication");
+		System.out.println("4. Division");
+		
+		int method = sc.nextInt();
+		
+		switch(method){
+			case 1:
+			System.out.println("Add:"+ calci.addition(a,b));
+			break;
+			case 2:
+			System.out.println("Sub:"+ calci.subtraction(a,b));
+			break;
+			case 3:
+			System.out.println("Mult:"+ calci.multiple(a,b));
+			break;
+			case 4:
+			if(b != 0){
+				System.out.println("Div:"+ calci.division(a,b));
+			} else {
+				System.out.println("Invalid number");
+			}
+			break;
+			default:
+			System.out.println("Invalid choice");
+		}
+
+	}
+} */
