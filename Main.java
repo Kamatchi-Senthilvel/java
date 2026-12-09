@@ -132,6 +132,8 @@
 // 	}
 // }
 
+/// ------------------------------- Basic Calculator --------------------------------
+
 
 /*import java.util.Scanner;
 
@@ -204,11 +206,11 @@ public class Main{
 
 */		
 
+// Basic Calculator
+
 /*import java.util.Scanner;
 
 class Calculator {
-	
-	
 
 	double addition(double a , double b){
 		return a + b ;
@@ -268,3 +270,115 @@ public class Main {
 
 	}
 } */
+
+
+// import java.util.Scanner;
+
+// public class Main {
+//     public static void main(String[] args) {
+
+//         Scanner sc = new Scanner(System.in);
+
+//         boolean a = true;
+
+//         while (a) {
+
+//             System.out.println("hai");
+
+//             System.out.println("Do you want to continue? (true/false)");
+
+//             a = sc.nextBoolean();
+//         }
+
+//         System.out.println("Program stopped!");
+
+//         sc.close();
+//     }
+// }
+
+
+//Basic Calculator
+
+
+// import java.util.Scanner;
+
+// public class Main {
+// 	public static void main(String[] args){
+// 		Scanner sc = new Scanner(System.in);
+// 		boolean userInput =  true;
+// 		while (userInput){
+// 			System.out.print("Enter first number:");
+// 			int a = sc.nextInt();
+// 			System.out.print("Enter second number: ");
+// 			int b = sc.nextInt();
+			
+// 			System.out.println("Choose operation:");
+// 			System.out.println("1. Addition");
+// 			System.out.println("2. Subtraction");
+// 			System.out.println("3. Multiplication");
+// 			System.out.println("4. Division");
+			
+// 			int method = sc.nextInt();
+		
+// 			switch(method){
+// 				case 1:
+// 				System.out.println("Add:"+ (a+b));
+// 				break;
+// 				case 2:
+// 				System.out.println("Sub:"+ (a-b));
+// 				break;
+// 				case 3:
+// 				System.out.println("Mult:"+ (a*b));
+// 				break;
+// 				case 4:
+// 				if(b != 0){
+// 				System.out.println("Div:"+ (a/b));
+// 				} else {
+// 				System.out.println("Invalid number");
+// 				}
+// 				break;
+// 				default:
+// 				System.out.println("Invalid choice");
+// 			}
+			
+// 			System.out.print("Do you want continue ? (true/false): ");
+// 			userInput = sc.nextBoolean();
+// 		}
+// 	}
+// }
+
+
+
+////// --------------------- Student Marks and Type Conversion --------------------
+
+/*import java.util.Scanner;
+
+public class Main {
+	String studentName = "kaviya";
+	int social = 94;
+	int maths = 96;
+	int tamil = 99;
+	int total ;
+	
+	int calculateTotal(){
+		total = social + maths + tamil;
+		return total;
+	}
+	
+	double average(){
+		return (double) total/3;
+	}
+	
+	public static void main(String[] args){
+		Main obj = new Main();
+		System.out.println("Student Name :" + obj.studentName);
+		System.out.println("Total Mark :" + obj.calculateTotal());
+		System.out.println("Average :" + obj.average());
+	}
+}*/
+
+
+
+
+
+
